@@ -15,11 +15,14 @@ a) detected
 
 ![Detected green1](https://github.com/nels3/ComputerVision4Melson/blob/main/documentation/face_green2.png)
 ![Detected green2](https://github.com/nels3/ComputerVision4Melson/blob/main/documentation/face_green3.png)
+***
 
 b) not detected (correct behavior and expected)
 
 ![Not detected red1](https://github.com/nels3/ComputerVision4Melson/blob/main/documentation/face_red1.png)
 ![Not detected red2](https://github.com/nels3/ComputerVision4Melson/blob/main/documentation/face_red2.png)
+***
+
 4. Create ROI under the face and search with template matching for KNR logo
 
 5. If KNR logo present -> mark it in the result
