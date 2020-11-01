@@ -1,6 +1,6 @@
-Welcome to the ComputerVision4Melson wiki!
+Welcome to the ComputerVision4Melson wiki - player signals recognitions!
 
-The main task for this repository is to create software for the humanoid robot Melson based on computer vision. It uses ROS 2 - foxy. 
+The main task for this repository is to create software for the humanoid robot Melson based on computer vision. This part mainly focuses on freestyle for Melson. It uses ROS 2 - foxy. 
 
 # Part 1 - user face recognition
 package - person recognition
